@@ -1,0 +1,42 @@
+{
+    "name": "rossaddison/storecove-client",
+    "description": "Generated PHP client for the Storecove API (v2), for use by rossaddison/invoice",
+    "keywords": [
+        "storecove",
+        "peppol",
+        "e-invoicing",
+        "ubl",
+        "api",
+        "sdk"
+    ],
+    "homepage": "https://github.com/rossaddison/storecove-client",
+    "license": "BSD-3-Clause",
+    "authors": [
+        {
+            "name": "Ross Addison",
+            "homepage": "https://github.com/rossaddison"
+        }
+    ],
+    "support": {
+        "source": "https://github.com/rossaddison/storecove-client",
+        "issues": "https://github.com/rossaddison/storecove-client/issues"
+    },
+    "require": {
+        "php": "^8.1",
+        "ext-curl": "*",
+        "ext-json": "*",
+        "ext-mbstring": "*",
+        "guzzlehttp/guzzle": ">=7.15.5",
+        "guzzlehttp/psr7": ">=2.13.1"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.0 || ^11.0",
+        "friendsofphp/php-cs-fixer": "^3.5"
+    },
+    "autoload": {
+        "psr-4": { "RossAddison\\StorecoveClient\\" : "src/" }
+    },
+    "autoload-dev": {
+        "psr-4": { "RossAddison\\StorecoveClient\\Test\\" : "test/" }
+    }
+}
