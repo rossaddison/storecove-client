@@ -1,6 +1,6 @@
 {
     "name": "rossaddison/storecove-client",
-    "description": "Generated PHP client for the Storecove API (v2), for use by rossaddison/invoice",
+    "description": "Hand-written PHP client for the Storecove API (v2), for use by rossaddison/invoice",
     "keywords": [
         "storecove",
         "peppol",
