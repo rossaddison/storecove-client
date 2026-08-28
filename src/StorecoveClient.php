@@ -15,7 +15,7 @@ use RossAddison\StorecoveClient\Model\DocumentSubmissionResult;
  * Minimal Storecove API v2 client — deliberately only wraps the one
  * endpoint rossaddison/invoice actually calls (POST /document_submissions),
  * rather than a generated client covering Storecove's full ~35-endpoint
- * surface. See rossaddison/invoice's project_openapi_storecove_client_pivot
+ * surface. See rossaddison/invoice's project_storecove_client_openapi_pivot
  * memory for why this replaced a full OpenAPI-generated client.
  */
 final readonly class StorecoveClient
